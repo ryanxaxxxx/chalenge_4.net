@@ -91,6 +91,28 @@ Lá você poderá explorar todos os endpoints e realizar testes diretamente no S
 
 ---
 
+🧪 Instruções para Executar os Testes
+
+Este projeto utiliza xUnit e Microsoft.AspNetCore.Mvc.Testing para realizar testes automatizados de integração e unidade.
+
+▶️ Executando os testes pelo terminal
+
+Na raiz da solução, execute o seguinte comando:
+
+dotnet test
+
+---
+
+▶️ Executando os testes pelo Visual Studio
+
+Abra a solução (MotoApi.sln)
+
+No menu superior, vá em Testes → Executar Todos os Testes
+
+Veja os resultados na janela Gerenciador de Testes
+
+---
+
 ## 📌 Exemplos de Endpoints
 
 * **GET /api/motos** → Lista todas as motos (com paginação e filtros).
